@@ -5,6 +5,9 @@ import { LoadingDashboard } from '@/components/dashboard/loading-dashboard';
 import { GridBackground } from '@/components/aceternity/grid-background';
 import { SeedButton } from '@/components/seed-button';
 
+// Data comes from MongoDB and can change outside the app, so render on every request
+export const dynamic = 'force-dynamic';
+
 export default async function DashboardPage() {
   const data = await getDashboardData();
 

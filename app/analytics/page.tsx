@@ -4,6 +4,9 @@ import { AnalyticsCharts } from '@/components/charts/analytics-charts';
 import { GridBackground } from '@/components/aceternity/grid-background';
 import { Skeleton } from '@/components/ui/skeleton';
 
+// Data comes from MongoDB and can change outside the app, so render on every request
+export const dynamic = 'force-dynamic';
+
 function LoadingAnalytics() {
   return (
     <div className="space-y-6">

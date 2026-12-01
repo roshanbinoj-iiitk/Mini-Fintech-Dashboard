@@ -4,6 +4,9 @@ import { InsightsDisplay } from '@/components/insights/insights-display';
 import { GridBackground } from '@/components/aceternity/grid-background';
 import { Skeleton } from '@/components/ui/skeleton';
 
+// Data comes from MongoDB and can change outside the app, so render on every request
+export const dynamic = 'force-dynamic';
+
 function LoadingInsights() {
   return (
     <div className="space-y-6">
