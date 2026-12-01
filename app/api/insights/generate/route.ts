@@ -54,7 +54,7 @@ You must return ONLY a JSON object matching this exact structure:
 
     const chatCompletion = await groq.chat.completions.create({
       messages: [{ role: 'user', content: prompt }],
-      model: 'meta-llama/llama-4-scout-17b-16e-instruct',
+      model: 'openai/gpt-oss-120b',
       temperature: 0.2,
       response_format: { type: "json_object" }
     });
